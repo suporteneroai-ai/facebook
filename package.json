@@ -1,0 +1,18 @@
+{
+  "name": "meta-ads-manager-local",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Plataforma local de gerenciamento de anúncios estilo Meta Ads Manager",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "node tests/ads-manager.test.js",
+    "test:portfolios": "node tests/portfolios.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.0"
+  }
+}

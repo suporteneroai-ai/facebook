@@ -1,0 +1,373 @@
+﻿<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Meta Business Suite</title>
+  <meta name="description" content="Descubra como o Gerenciador de Anúncios da Meta pode ajudar a gerenciar suas campanhas de anúncios do Facebook e do Instagram no seu navegador da web ou no app para celular.">
+  <link rel="icon" type="image/png" href="/assets/meta-logo-mark.png">
+  <link rel="apple-touch-icon" href="/assets/meta-logo-mark.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/ads_manager.css?v=3">
+  <link rel="stylesheet" href="/ads_manager_refinements.css?v=6">
+  
+</head>
+<body class="landing-page">
+
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="gbm-nav" id="GBMResponsiveNavigationHeader">
+    <div class="gbm-nav-inner">
+      <a class="gbm-brand" href="/" data-disablelogging="true">
+        <img src="/assets/brand-logo.svg" alt="Meta for Business (antigo Facebook para Empresas)" width="66" height="15">
+      </a>
+
+      <nav class="gbm-nav-links" aria-label="Navegação principal">
+        <button type="button" aria-expanded="false" aria-controls="gbm-nav-menu" data-menu="comecar">Começar</button>
+        <button type="button" aria-expanded="false" aria-controls="gbm-nav-menu" data-menu="anunciar">Anunciar</button>
+        <button type="button" aria-expanded="false" aria-controls="gbm-nav-menu" data-menu="aprender">Aprender</button>
+        <button type="button" aria-expanded="false" aria-controls="gbm-nav-menu" data-menu="suporte">Suporte</button>
+      </nav>
+
+      <div class="gbm-mega-menu" id="gbm-nav-menu" aria-label="Menu de navegação" hidden>
+        <div class="gbm-mega-menu-inner" aria-live="polite"></div>
+      </div>
+
+      <div class="gbm-nav-actions">
+        <a class="gbm-search" href="#" aria-label="Pesquisar">
+          <img src="/assets/icon-search.svg" alt="" width="20" height="20">
+        </a>
+
+        <a class="gbm-account" href="#" data-testid="gbm-account-menu-toggle">
+          <img src="/assets/account.svg" alt="" width="40" height="40">
+          <svg class="gbm-chevron" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <path d="M8.23434 10.9945C7.8187 11.3582 7.77658 11.99 8.14026 12.4056L15.1402 20.4056C15.3301 20.6226 15.6044 20.7471 15.8928 20.7471C16.1812 20.7471 16.4555 20.6226 16.6454 20.4056L23.6454 12.4056C24.0091 11.99 23.9669 11.3582 23.5513 10.9945C23.1357 10.6308 22.5039 10.6729 22.1402 11.0886L15.8928 18.2285L9.64542 11.0886C9.28173 10.6729 8.64997 10.6308 8.23434 10.9945Z" fill="currentColor"/>
+          </svg>
+        </a>
+
+        <div class="gbm-startnow-group">
+          <a class="gbm-startnow" href="#" id="nav_StartNow_AM_button">Começar agora</a>
+          <span class="gbm-startnow-caret" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="m8 12 8 8 8-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= HERO ================= -->
+  <section class="gbm-hero">
+    <div class="gbm-hero-inner">
+      <div class="gbm-hero-copy">
+        <h2 class="gbm-hero-title">Gerenciador de Anúncios</h2>
+        <p class="gbm-hero-sub">Crie e gerencie seus anúncios em um dispositivo móvel ou desktop.</p>
+        <a class="gbm-btn" href="/#/adsmanager/manage/campaigns?act=1635129420478266&amp;attribution_windows=default&amp;columns=name%2Cdelivery%2Crecommendations_guidance%2Cattribution_setting%2Cresults%2Ccost_per_result%2Cbudget%2Cspend%2Cimpressions%2Creach%2Cschedule%2Cend_time%2Cbid%2Clast_significant_edit%2Cquality_score_organic%2Cquality_score_ectr%2Cquality_score_ecvr%2Ccampaign_name&amp;date=2026-11-14_2026-12-13%2Clast_30d&amp;insights_date=2026-11-14_2026-12-13%2Clast_30d&amp;nav_source=fb4b&amp;selected_ad_ids=120259866073140093&amp;treenav=true">Acessar o Gerenciador de Anúncios</a>
+      </div>
+      <div class="gbm-hero-media">
+        <div class="gbm-hero-video-wrap">
+          <video class="gbm-hero-video" src="/assets/hero-video.mp4" muted autoplay loop playsinline preload="auto"></video>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SIDENAV + INTRO ================= -->
+  <section class="gbm-product">
+    <div class="gbm-product-inner">
+
+      <aside class="gbm-sidenav">
+        <div class="gbm-sidenav-head">
+          <a class="gbm-sidenav-active" href="#">Visão geral</a>
+          <div class="gbm-sidenav-arrows">
+            <a href="#" aria-label="Anterior" data-ms="product-sidenav-prev-arrow">
+              <img src="/assets/icon-arrow-prev.svg" alt="" width="32" height="32">
+            </a>
+            <a href="#" aria-label="Próximo" data-ms="product-sidenav-next-arrow">
+              <img src="/assets/icon-arrow-next.svg" alt="" width="32" height="32">
+            </a>
+          </div>
+        </div>
+        <nav class="gbm-sidenav-links">
+          <a class="is-active" href="#">Visão geral</a>
+          <a href="#">Começar</a>
+          <a href="#">Dicas</a>
+          <a href="#">Ajuda</a>
+        </nav>
+      </aside>
+
+      <div class="gbm-main">
+
+        <!-- ---------- INTRODUÇÃO ---------- -->
+        <div class="gbm-intro">
+          <div class="gbm-intro-copy">
+            <h5 class="gbm-eyebrow">
+              <img src="/assets/arrow-h5.svg" width="16" height="16" alt="Seta para baixo: Introdução ao Gerenciador de Anúncios do Facebook">Introdução
+            </h5>
+            <h1 class="gbm-h1">O que é o Gerenciador de Anúncios?</h1>
+            <p class="gbm-p">O Gerenciador de Anúncios é o seu ponto de partida para <a href="#">veicular anúncios no Facebook, no Instagram, no Messenger ou no Audience Network</a>. Ele é uma ferramenta completa para criar anúncios, gerenciar quando e onde eles serão veiculados e acompanhar o desempenho das campanhas em relação às suas <a href="#">metas de marketing</a>.</p>
+            <p class="gbm-p">Com o app do Gerenciador de Anúncios para iOS e Android, você pode ficar de olho na campanha em qualquer lugar. É possível criar e editar anúncios onde estiver, além de gerenciar os orçamentos e as programações dos anúncios e acompanhar o desempenho deles.</p>
+
+            <div class="gbm-intro-buttons">
+              <a class="gbm-outline-btn" href="/#/adsmanager/manage/campaigns?act=1635129420478266&amp;attribution_windows=default&amp;date=2026-11-14_2026-12-13%2Clast_30d&amp;insights_date=2026-11-14_2026-12-13%2Clast_30d&amp;nav_source=fb4b&amp;treenav=true">
+                <span>Acessar o Gerenciador de Anúncios</span>
+                <img src="/assets/arrow-btn.svg" alt="" width="24" height="24">
+              </a>
+              <a class="gbm-outline-btn" href="#">
+                <span>Baixar o app Gerenciador de Anúncios na App Store</span>
+                <img src="/assets/arrow-btn.svg" alt="" width="24" height="24">
+              </a>
+              <a class="gbm-outline-btn" href="#">
+                <span>Baixar o app Gerenciador de Anúncios no Google Play</span>
+                <img src="/assets/arrow-btn.svg" alt="" width="24" height="24">
+              </a>
+            </div>
+          </div>
+
+          <div class="gbm-intro-media">
+            <div class="gbm-intro-video-wrap">
+              <video class="gbm-intro-video" src="/assets/tutorial.mp4" muted autoplay loop playsinline preload="auto"></video>
+            </div>
+          </div>
+        </div>
+
+        <!-- ---------- PRINCIPAIS RECURSOS ---------- -->
+        <section class="gbm-features">
+          <h5 class="gbm-eyebrow">
+            <img src="/assets/arrow-h5.svg" width="16" height="16" alt="Seta para baixo: Principais recursos do Gerenciador de Anúncios do Facebook">Principais recursos
+          </h5>
+
+          <div class="gbm-cards">
+            <div class="gbm-card">
+              <h3>Criar anúncios totalmente novos.</h3>
+              <p>Selecione parâmetros de campanha, como objetivo de publicidade, de acordo com as suas metas de negócios. Além disso, é possível gerenciar o trabalho criativo: carregue o criativo do anúncio e escreva o texto dele. Depois, avalie como o anúncio aparece em diferentes dispositivos.</p>
+              <a class="gbm-card-link" href="#"><img src="/assets/arrow-learnmore.svg" alt="" width="24" height="24"><span>Saiba mais</span></a>
+            </div>
+            <div class="gbm-card">
+              <h3>Escolha o público.</h3>
+              <p>Defina seu público para um direcionamento de anúncios mais inteligente. Ajuste como quiser a amplitude ou a definição do seu público-alvo.</p>
+              <a class="gbm-card-link" href="#"><img src="/assets/arrow-learnmore.svg" alt="" width="24" height="24"><span>Saiba mais</span></a>
+            </div>
+            <div class="gbm-card">
+              <h3>Configurar e gerenciar os orçamentos de anúncio.</h3>
+              <p>Configure um orçamento geral para suas campanhas e defina se ele se aplicará ao dia ou a todo o ciclo de vida da campanha.</p>
+              <a class="gbm-card-link" href="#"><img src="/assets/arrow-learnmore.svg" alt="" width="24" height="24"><span>Saiba mais</span></a>
+            </div>
+            <div class="gbm-card">
+              <h3>Veicular anúncios em diferentes apps.</h3>
+              <p>Expanda seus anúncios automaticamente na família de apps e serviços do Facebook usando posicionamentos automáticos. Eles fornecem mais flexibilidade ao nosso sistema de veiculação, gerando resultados melhores para você.</p>
+              <a class="gbm-card-link" href="#"><img src="/assets/arrow-learnmore.svg" alt="" width="24" height="24"><span>Saiba mais</span></a>
+            </div>
+            <div class="gbm-card">
+              <h3>Ajustar suas campanhas.</h3>
+              <p>Edite seu orçamento, público, opções de posicionamento e criativo, incluindo edição de vários anúncios de uma só vez. Você pode pausar, duplicar ou reiniciar as campanhas de anúncios a qualquer momento.</p>
+              <a class="gbm-card-link" href="#"><img src="/assets/arrow-learnmore.svg" alt="" width="24" height="24"><span>Saiba mais</span></a>
+            </div>
+            <div class="gbm-card">
+              <h3>Aprimorar o desempenho com criativos dinâmicos.</h3>
+              <p>Veicule automaticamente anúncios personalizados com criativo dinâmico. Os criativos dinâmicos usam componentes de anúncio como imagens, vídeos e texto, combinando-os de acordo com os públicos.</p>
+              <a class="gbm-card-link" href="#"><img src="/assets/arrow-learnmore.svg" alt="" width="24" height="24"><span>Saiba mais</span></a>
+            </div>
+            <div class="gbm-card">
+              <h3>Testar quais anúncios funcionam melhor.</h3>
+              <p>Crie um teste A/B para determinar os melhores público-alvo, otimização da veiculação, posicionamentos, criativo ou conjuntos de produtos para cada uma das suas campanhas de anúncios.</p>
+              <a class="gbm-card-link" href="#"><img src="/assets/arrow-learnmore.svg" alt="" width="24" height="24"><span>Saiba mais</span></a>
+            </div>
+            <div class="gbm-card">
+              <h3>Obter insights em tempo real.</h3>
+              <p>Use ferramentas de relatórios e veja se os seus anúncios estão alcançando as metas desejadas. Ao observar as tendências ao longo do tempo, você poderá identificar elementos para ajustar, como imagem, orçamento ou público. Dessa forma, é possível melhorar o desempenho da campanha.</p>
+              <a class="gbm-card-link" href="#"><img src="/assets/arrow-learnmore.svg" alt="" width="24" height="24"><span>Saiba mais</span></a>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= NEWSLETTER ================= -->
+  <section class="gbm-newsletter">
+    <div class="gbm-newsletter-inner">
+      <div class="gbm-newsletter-copy">
+        <h2>Receba as atualizações mais recentes da Meta for Business.</h2>
+        <p>Forneça seu endereço de email para receber as atualizações mais recentes da Meta for Business, incluindo notícias, eventos e atualizações de produtos.</p>
+      </div>
+
+      <form class="gbm-newsletter-form" onsubmit="return false">
+        <div class="gbm-newsletter-fields">
+          <div class="gbm-field">
+            <input id="nlEmail" type="email" placeholder="Email *" aria-label="Email *" aria-required="true" autocomplete="email">
+          </div>
+          <div class="gbm-field">
+            <div class="gbm-combobox" role="combobox" tabindex="0" aria-haspopup="listbox" aria-expanded="false" aria-label="Selecione o país *">
+              <span class="gbm-combobox-text">
+                <span class="gbm-combobox-label">Selecione o país *</span>
+                <span class="gbm-combobox-value">Estados Unidos da América</span>
+              </span>
+              <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" clip-rule="evenodd" d="M4.341 7.247a1 1 0 0 1 1.412.095L12 14.482l6.247-7.14a1 1 0 0 1 1.506 1.317l-7 8a1 1 0 0 1-1.506 0l-7-8a1 1 0 0 1 .095-1.412z"/></svg>
+            </div>
+          </div>
+        </div>
+        <span class="gbm-legal">Ao enviar este formulário, você concorda em receber comunicações eletrônicas da Meta relacionadas a marketing, incluindo notícias, eventos, atualizações e emails promocionais. Você pode remover seu consentimento e cancelar o recebimento desses emails a qualquer momento. Clique no link de cancelamento incluído nos nossos emails. Para mais informações sobre como a Meta lida com seus dados, leia a <a href="#">Política de Dados.</a></span>
+        <button class="gbm-submit" type="submit">Enviar</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <div class="gbm-footer-divider"><div></div></div>
+
+  <footer class="gbm-footer" id="GBMResponsiveNavigationFooter">
+    <div class="gbm-footer-inner">
+      <div class="gbm-footer-cols">
+        <div class="gbm-footer-col">
+          <span class="gbm-footer-title">Tecnologias da Meta</span>
+          <a href="#">Facebook</a>
+          <a href="#">Instagram</a>
+          <a href="#">Messenger</a>
+          <a href="#">WhatsApp</a>
+          <a href="#">Audience Network</a>
+          <a href="#">Meta Quest</a>
+          <a href="#">Workplace</a>
+          <a href="#">Meta for Work</a>
+        </div>
+        <div class="gbm-footer-col">
+          <span class="gbm-footer-title">Ferramentas</span>
+          <a href="#">Ferramentas gratuitas</a>
+          <a href="#">Páginas do Facebook</a>
+          <a href="#">Perfis do Instagram</a>
+          <a href="#">Stories</a>
+          <a href="#">Lojas</a>
+          <a href="#">Meta Business Suite</a>
+          <a href="#">Anúncios do Facebook</a>
+          <a href="#">Anúncios do Messenger</a>
+          <a href="#">Anúncios do Instagram</a>
+          <a href="#">Anúncios em vídeo</a>
+          <a href="#">Gerenciador de Anúncios</a>
+          <a href="#">Meta One</a>
+          <a href="#">Muse for Small Business</a>
+        </div>
+        <div class="gbm-footer-col">
+          <span class="gbm-footer-title">Metas</span>
+          <a href="#">Configurar uma Página do Facebook</a>
+          <a href="#">Aumentar o reconhecimento da marca</a>
+          <a href="#">Promova sua empresa local</a>
+          <a href="#">Aumentar as suas vendas online</a>
+          <a href="#">Promover seu app</a>
+          <a href="#">Gerar leads</a>
+          <a href="#">Mensurar e otimizar anúncios</a>
+          <a href="#">Fazer o redirecionamento para clientes existentes</a>
+          <a href="#">Ver todas as metas</a>
+        </div>
+        <div class="gbm-footer-col">
+          <span class="gbm-footer-title">Tipos de empresas</span>
+          <a href="#">Pequena empresa</a>
+          <a href="#">Empresas de grande porte</a>
+          <a href="#">Agência</a>
+          <a href="#">Mídia e publisher</a>
+          <a href="#">Criador de conteúdo</a>
+          <a href="#">Desenvolvedor</a>
+          <a href="#">Parceiro de negócios</a>
+        </div>
+        <div class="gbm-footer-col">
+          <span class="gbm-footer-title">Setores</span>
+          <a href="#">Automotivo</a>
+          <a href="#">Bens de consumo não duráveis</a>
+          <a href="#">Comércio eletrônico</a>
+          <a href="#">Entretenimento e mídia</a>
+          <a href="#">Serviços financeiros</a>
+          <a href="#">Jogos</a>
+          <a href="#">Imóveis</a>
+          <a href="#">Restaurantes</a>
+          <a href="#">Varejo</a>
+          <a href="#">Tecnologia e telecomunicações</a>
+          <a href="#">Viagens</a>
+        </div>
+        <div class="gbm-footer-col">
+          <span class="gbm-footer-title">Inspiração</span>
+          <a href="#">Notícias de empresas</a>
+          <a href="#">Estudos de caso</a>
+          <a href="#">Eventos</a>
+          <a href="#">Central de Criativos</a>
+        </div>
+        <div class="gbm-footer-col">
+          <span class="gbm-footer-title">Habilidades e treinamento</span>
+          <a href="#">Aprendizado online</a>
+          <a href="#">Programas de certificação</a>
+          <a href="#">Webinars</a>
+        </div>
+        <div class="gbm-footer-col">
+          <span class="gbm-footer-title">Guias e recursos</span>
+          <a href="#">Guia de anúncios</a>
+          <a href="#">Adequação e segurança para marcas</a>
+          <a href="#">Livro "Clique aqui"</a>
+          <a href="#">Central de Educação em Marketing</a>
+          <a href="#">Responsabilidade da mídia</a>
+          <a href="#">Mapa do site</a>
+        </div>
+        <div class="gbm-footer-col">
+          <span class="gbm-footer-title">Central de Ajuda para Empresas</span>
+          <a href="#">Criar e gerenciar contas</a>
+          <a href="#">Publicar e distribuir conteúdo</a>
+          <a href="#">Anunciar</a>
+          <a href="#">Vender no Facebook e no Instagram</a>
+          <a href="#">Monetizar seu conteúdo ou app</a>
+          <a href="#">Ver todos os artigos</a>
+        </div>
+      </div>
+
+      <div class="gbm-footer-bottom">
+        <div class="gbm-footer-bottom-left">
+          <a class="gbm-copyright" href="https://www.facebook.com/">© 2026 Meta</a>
+          <div class="gbm-social">
+            <a href="#" aria-label="Facebook da Meta for Business"><img src="/assets/social-fb.svg" alt="" width="24" height="24"></a>
+            <a href="#" aria-label="Instagram da Meta for Business"><img src="/assets/social-ig.svg" alt="" width="24" height="24"></a>
+            <a href="#" aria-label="Twitter da Meta for Business"><img src="/assets/social-tw.svg" alt="" width="24" height="24"></a>
+            <a href="#" aria-label="LinkedIn da Meta for Business"><img src="/assets/social-li.svg" alt="" width="24" height="24"></a>
+          </div>
+        </div>
+
+        <div class="gbm-footer-bottom-right">
+          <nav class="gbm-legal-links">
+            <a href="#">Sobre</a>
+            <a href="#">Desenvolvedores</a>
+            <a href="#">Carreiras</a>
+            <a href="#">Privacidade</a>
+            <a href="#">Cookies</a>
+            <a href="#">Termos</a>
+            <a href="#">Central de Ajuda</a>
+          </nav>
+          <div class="gbm-langs">
+            <a href="#" dir="ltr">Português (Brasil)</a>
+            <a href="#" dir="ltr">English (US)</a>
+            <a href="#" dir="ltr">English (UK)</a>
+            <a href="#" dir="ltr">Español</a>
+            <a href="#" dir="ltr">Français (France)</a>
+            <a href="#" dir="ltr">Español (España)</a>
+            <a href="#" role="button">Mais idiomas</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= CARD FLUTUANTE ================= -->
+  <div class="gbm-floating-card" role="dialog" aria-label="Entre no Meta for Business">
+    <a class="gbm-floating-close" href="#" role="button" aria-label="Fechar">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </a>
+    <h4 class="gbm-floating-title">
+      <img src="/assets/meta-logo-mark.png" width="24" height="21" alt="">
+      Entrar no Meta for Business
+    </h4>
+    <p class="gbm-floating-text">Gerencie suas contas de anúncios e obtenha suporte personalizado.</p>
+    <a class="gbm-floating-btn" href="#">
+      <img src="/assets/login-fb.svg" width="24" height="24" alt="">
+      Entrar com o Facebook
+    </a>
+  </div>
+
+  <script src="/app.js"></script>
+  <script src="/ads_manager.js?v=7"></script>
+</body>
+</html>
