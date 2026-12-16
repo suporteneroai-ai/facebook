@@ -7,12 +7,16 @@
     "start": "node server.js",
     "dev": "node server.js",
     "test": "node tests/ads-manager.test.js",
-    "test:portfolios": "node tests/portfolios.test.js"
+    "test:portfolios": "node tests/portfolios.test.js",
+    "test:supabase": "node tests/supabase.test.js"
   },
   "engines": {
     "node": ">=18"
   },
   "devDependencies": {
     "playwright": "^1.66.0"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.120.1"
   }
 }

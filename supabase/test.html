@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Supabase — teste de conexão</title>
+</head>
+<body>
+  <h1>Supabase — teste de conexão</h1>
+  <p id="status" data-test-status="pending">Verificando…</p>
+  <pre id="details"></pre>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
+  <script src="/supabase/config.js"></script>
+  <script src="/supabase/client.js"></script>
+  <script>
+    (async function () {
+      var status = document.getElementById('status');
+      var details = document.getElementById('details');
+
+      if (!window.supabaseClient) {
+        status.dataset.testStatus = 'error';
+        status.textContent = 'Cliente Supabase não inicializado.';
+        return;
+      }
+
+      var result = await window.supabaseCheckConnection();
+      status.dataset.testStatus = result.ok ? 'ok' : 'error';
+      status.textContent = result.ok ? 'Conectado ao Supabase' : 'Falha na conexão';
+      details.textContent = JSON.stringify(result, null, 2);
+    })();
+  </script>
+</body>
+</html>
