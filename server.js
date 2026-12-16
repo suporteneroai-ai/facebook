@@ -117,8 +117,10 @@ http.createServer((req, res) => {
 
   fs.readFile(file, (err, content) => {
     if (err) {
-      res.writeHead(404, { 'Content-Type': 'text/html; charset=utf-8' });
-      return res.end('<!doctype html><html><body><h2>404 — Página não encontrada</h2><a href="/">Voltar ao início</a></body></html>');
+      return fs.readFile(path.join(root, '404.html'), (e2, page404) => {
+        res.writeHead(404, { 'Content-Type': 'text/html; charset=utf-8' });
+        res.end(e2 ? '<!doctype html><html><body><h2>404 — Página não encontrada</h2><a href="/">Voltar ao início</a></body></html>' : page404);
+      });
     }
     const ext = path.extname(file).toLowerCase();
     res.writeHead(200, {

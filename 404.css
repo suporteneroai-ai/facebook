@@ -1,0 +1,118 @@
+:root{
+  --fb-blue:#1877f2;
+  --fb-blue-hover:#166fe5;
+  --fb-text:#1c1e21;
+  --fb-muted:#65676b;
+  --fb-border:#ced0d4;
+  --fb-chip:#e4e6eb;
+  --fb-search:#f0f2f5;
+  --fb-badge:#e41e3f;
+  --header-h:56px;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+html{-webkit-text-size-adjust:100%}
+
+body{
+  margin:0;
+  background:#f0f2f5;
+  color:var(--fb-text);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+/* ===================== Cabeçalho ===================== */
+.fb-header{
+  position:fixed;
+  top:0;left:0;right:0;
+  height:var(--header-h);
+  background:#fff;
+  border-bottom:1px solid var(--fb-border);
+  box-shadow:0 1px 2px rgba(0,0,0,.08);
+  display:flex;
+  align-items:center;
+  gap:16px;
+  padding:0 16px;
+  z-index:100;
+}
+
+.fb-header-left{display:flex;align-items:center;gap:8px;flex:1 1 0;min-width:0}
+
+.fb-logo{display:flex;align-items:center;justify-content:center;width:40px;height:40px;text-decoration:none;flex:0 0 auto}
+
+.fb-search{display:flex;align-items:center;gap:8px;background:var(--fb-search);border-radius:20px;height:40px;padding:0 12px;width:240px;color:var(--fb-muted);font-size:15px}
+.fb-search svg{flex:0 0 auto}
+.fb-search span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+.fb-nav{display:flex;align-items:center;justify-content:center;gap:8px;flex:1 1 0}
+.fb-nav-item{position:relative;display:flex;align-items:center;justify-content:center;width:112px;height:48px;border-radius:8px;color:var(--fb-muted);text-decoration:none}
+.fb-nav-item:hover{background:#f2f2f2}
+.fb-nav-item.is-active{color:var(--fb-blue)}
+.fb-nav-item.is-active::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:3px;background:var(--fb-blue);border-radius:2px}
+
+.fb-header-right{display:flex;align-items:center;justify-content:flex-end;gap:8px;flex:1 1 0}
+
+.fb-friends{display:flex;align-items:center;height:40px;padding:0 14px;background:var(--fb-chip);border-radius:20px;color:#050505;font-size:15px;font-weight:600;text-decoration:none;white-space:nowrap}
+.fb-friends:hover{background:#d8dade}
+
+.fb-icon-btn{position:relative;width:40px;height:40px;border-radius:50%;background:var(--fb-chip);display:flex;align-items:center;justify-content:center;color:#050505;text-decoration:none;flex:0 0 auto}
+.fb-icon-btn:hover{background:#d8dade}
+
+.fb-avatar{width:40px;height:40px;border-radius:50%;object-fit:cover;display:block;flex:0 0 auto}
+.fb-avatar-wrap{display:block;width:40px;height:40px;border-radius:50%;overflow:hidden;flex:0 0 auto;border:1px solid var(--fb-border)}
+
+.fb-badge{position:absolute;top:-4px;right:-4px;min-width:18px;height:18px;padding:0 5px;border-radius:9px;background:var(--fb-badge);color:#fff;font-size:12px;font-weight:700;line-height:18px;text-align:center}
+
+/* ===================== Conteúdo 404 ===================== */
+.fb-404{
+  min-height:100vh;
+  padding:calc(var(--header-h) + 24px) 16px 24px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+}
+
+.fb-404-inner{max-width:500px;width:100%}
+
+.fb-404-icon{width:112px;height:112px;display:block;margin:0 auto 17px;overflow:visible}
+
+.fb-404-title{margin:0 0 8px;font-size:20px;font-weight:700;line-height:1.2;color:var(--fb-text)}
+
+.fb-404-text{margin:0 0 20px;font-size:15px;line-height:1.3333;color:var(--fb-muted)}
+
+.fb-404-btn{display:inline-block;min-width:140px;background:var(--fb-blue);color:#fff;font-size:15px;font-weight:600;padding:8px 20px;border-radius:6px;text-decoration:none;margin-bottom:14px}
+.fb-404-btn:hover{background:var(--fb-blue-hover)}
+
+.fb-404-links{display:flex;flex-direction:column;gap:8px}
+.fb-404-link{color:var(--fb-blue);font-size:15px;text-decoration:none}
+.fb-404-link:hover{text-decoration:underline}
+
+/* ===================== Botão flutuante ===================== */
+.fb-fab{
+  position:fixed;
+  right:20px;bottom:20px;
+  width:48px;height:48px;
+  border-radius:50%;
+  background:#fff;
+  border:0;
+  box-shadow:0 2px 8px rgba(0,0,0,.2);
+  display:flex;align-items:center;justify-content:center;
+  color:#050505;
+  cursor:pointer;
+  z-index:100;
+}
+.fb-fab:hover{background:#f2f2f2}
+
+/* ===================== Responsivo ===================== */
+@media (max-width:920px){
+  .fb-nav{display:none}
+  .fb-search{width:40px;justify-content:center;padding:0}
+  .fb-search span{display:none}
+}
+
+@media (max-width:640px){
+  .fb-friends{display:none}
+}
